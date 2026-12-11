@@ -23,7 +23,7 @@
 		"@tax/rules": "workspace:*"
 	},
 	"devDependencies": {
-		"@types/node": "26.6.6"
+		"@types/node": "26.6.11"
 	},
 	"bin": {
 		"tax-tracker": "dist/index.js"
